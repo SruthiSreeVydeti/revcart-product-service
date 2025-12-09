@@ -1,0 +1,13 @@
+D:\RevCart-Microservices\backend-services\product-service\src\main\java\com\revcart\product\controller\CouponController.java
+D:\RevCart-Microservices\backend-services\product-service\src\main\java\com\revcart\product\controller\ProductController.java
+D:\RevCart-Microservices\backend-services\product-service\src\main\java\com\revcart\product\controller\RecommendationController.java
+D:\RevCart-Microservices\backend-services\product-service\src\main\java\com\revcart\product\controller\SearchController.java
+D:\RevCart-Microservices\backend-services\product-service\src\main\java\com\revcart\product\dto\ProductRequest.java
+D:\RevCart-Microservices\backend-services\product-service\src\main\java\com\revcart\product\entity\Coupon.java
+D:\RevCart-Microservices\backend-services\product-service\src\main\java\com\revcart\product\entity\Product.java
+D:\RevCart-Microservices\backend-services\product-service\src\main\java\com\revcart\product\ProductServiceApplication.java
+D:\RevCart-Microservices\backend-services\product-service\src\main\java\com\revcart\product\repository\CouponRepository.java
+D:\RevCart-Microservices\backend-services\product-service\src\main\java\com\revcart\product\repository\ProductRepository.java
+D:\RevCart-Microservices\backend-services\product-service\src\main\java\com\revcart\product\service\ProductService.java
+D:\RevCart-Microservices\backend-services\product-service\src\main\java\com\revcart\product\service\RecommendationService.java
+D:\RevCart-Microservices\backend-services\product-service\src\main\java\com\revcart\product\service\SearchService.java

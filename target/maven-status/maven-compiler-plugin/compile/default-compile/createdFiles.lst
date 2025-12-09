@@ -1,0 +1,10 @@
+com\revcart\product\controller\ProductController.class
+com\revcart\product\entity\Product.class
+com\revcart\product\controller\SearchController.class
+com\revcart\product\dto\ProductRequest.class
+com\revcart\product\service\SearchService.class
+com\revcart\product\controller\RecommendationController.class
+com\revcart\product\repository\ProductRepository.class
+com\revcart\product\service\RecommendationService.class
+com\revcart\product\service\ProductService.class
+com\revcart\product\ProductServiceApplication.class
